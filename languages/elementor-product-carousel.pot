@@ -1,0 +1,222 @@
+# Translation file for Elementor Product Carousel
+# Copyright (C) 2026 songshan
+# This file is distributed under the same license as the Elementor Product Carousel package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Elementor Product Carousel 1.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com\n"
+"POT-Creation-Date: 2026-03-21 00:00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Generator: Poedit 3.0\n"
+
+#: elementor-product-carousel.php:40
+msgid "Elementor Product Carousel 需要 Elementor 插件激活"
+msgstr ""
+
+#: elementor-product-carousel.php:41
+msgid "不兼容的 PHP 版本"
+msgstr ""
+
+#: elementor-product-carousel.php:50
+msgid "此插件需要 PHP 8.2 或更高版本"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:35
+msgid "商品轮播"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:105
+msgid "商品项目"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:122
+msgid "商品图片"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:131
+msgid "商品标题"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:132
+msgid "输入商品标题"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:140
+msgid "商品描述"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:141
+msgid "输入商品描述"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:149
+msgid "商品链接"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:150
+msgid "https://example.com"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:156
+msgid "商品列表"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:158
+msgid "商品 1"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:159
+msgid "商品描述 1"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:162
+msgid "商品 2"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:163
+msgid "商品描述 2"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:171
+msgid "轮播设置"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:179
+msgid "桌面端列数"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:188
+msgid "平板端列数"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:197
+msgid "手机端列数"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:206
+msgid "自动播放"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:207
+msgid "开启"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:208
+msgid "关闭"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:216
+msgid "自动播放延迟（毫秒）"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:226
+msgid "循环播放"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:235
+msgid "显示导航箭头"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:236
+msgid "显示"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:237
+msgid "隐藏"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:246
+msgid "显示分页指示器"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:256
+msgid "商品间距（像素）"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:267
+msgid "商品卡片"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:274
+msgid "图片长宽比"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:277
+msgid "正方形 (1:1)"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:278
+msgid "4:3"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:279
+msgid "16:9"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:280
+msgid "竖版 (3:4)"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:281
+msgid "竖版 (9:16)"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:288
+msgid "卡片背景色"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:297
+msgid "卡片边框"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:305
+msgid "卡片阴影"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:313
+msgid "卡片内边距"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:335
+msgid "标题样式"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:342
+msgid "标题颜色"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:351
+msgid "标题排版"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:358
+msgid "标题对齐"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:360
+msgid "左对齐"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:364
+msgid "居中"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:368
+msgid "右对齐"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:381
+msgid "描述样式"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:388
+msgid "描述颜色"
+msgstr ""
+
+#: includes/widgets/class-product-carousel.php:397
+msgid "描述排版"
+msgstr ""
